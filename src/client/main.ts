@@ -19,24 +19,24 @@ type LayerType = 'DEM' | 'ROADS' | 'DEM_ROADS';
 
 const REGIONS: Record<string, Region> = {
     FUJI: {
-        west: 138.65,
-        south: 35.25,
-        east: 138.85,
-        north: 35.45,
+        west: 138.25,
+        south: 34.85,
+        east: 139.25,
+        north: 35.85,
         name: 'Mount Fuji'
     },
     GRAND_CANYON: {
-        west: -112.3,
-        south: 36.0,
-        east: -111.9,
-        north: 36.4,
+        west: -112.85,
+        south: 35.45,
+        east: -111.35,
+        north: 36.95,
         name: 'Grand Canyon'
     },
     RIDGECREST_CA: {
-        west: -118.4,
-        south: 35.4,
-        east: -117.4,
-        north: 36.4,
+        west: -118.9,
+        south: 34.9,
+        east: -116.9,
+        north: 36.9,
         name: 'Ridgecrest, CA'
     }
 };

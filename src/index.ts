@@ -1,7 +1,7 @@
 import { EarthEngineService } from './server/earthengine_service';
 import { join } from 'path';
 
-const port = 3000;
+const port = 3001;
 
 const eeService = new EarthEngineService({
     keyFilePath: join(process.cwd(), 'earthengine.json'),
